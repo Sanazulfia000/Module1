@@ -1,4 +1,4 @@
-
+Sana Zulfia (26002394)
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
 ## 🎯 Aim
@@ -15,7 +15,12 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-Add Code here
+<img width="307" height="317" alt="image" src="https://github.com/user-attachments/assets/3c6e5c1b-ceb1-47f8-a018-2fbf7d3d0de3" />
+
 
 ## Output
+
+<img width="405" height="276" alt="image" src="https://github.com/user-attachments/assets/6433e733-bff1-478d-a5f0-acef9b69860a" />
+
 ## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
